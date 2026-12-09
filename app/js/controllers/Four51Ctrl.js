@@ -89,7 +89,7 @@ function ($scope, $route, $timeout, $location, $modal, $resource, Punchout, $451
 		},
 		"Anniversary": {
 			label: "Free anniversary gift",
-			title: "Happy Work Anniversary!",
+			title: "Happy Nestiversary!",
 			message: "Thank you for another great year with us. To celebrate, pick out one item from our anniversary gift collection, completely free.",
 			gift: "anniversary gift",
 			image: "",
