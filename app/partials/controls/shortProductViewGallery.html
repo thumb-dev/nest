@@ -83,7 +83,7 @@
 		  </p>
     </a>
     <!-- View Details Button to Open Modal -->
-    <button class="btn btn-info btn-block btn-md text-center add-to-cart-button" ng-click="$parent.$parent.openProductModal(LineItem)" style="margin-bottom:20px;" ng-hide="$parent.currentCategory.InteropID === 'css_marketing_print' || $parent.currentCategory.InteropID === 'css_hr_print'|| $parent.currentCategory.InteropID === 'nest_print_marketing'">Quick
+    <button class="btn btn-info btn-block btn-md text-center add-to-cart-button" ng-click="$parent.$parent.openProductModal(LineItem)" style="margin-bottom:20px;" ng-hide="$parent.currentCategory.InteropID === 'css_marketing_print' || $parent.currentCategory.InteropID === 'css_hr_print'|| $parent.currentCategory.InteropID === 'nest_print_marketing' || $parent.currentCategory.InteropID === 'nest_nhk' || $parent.currentCategory.InteropID === 'nest_ag'">Quick
       View</button>
     <!-- End view Details Button to Open Modal -->
     <a href="product/{{LineItem.Product.InteropID}}" style="min-height: 0;padding-bottom: 0;padding-top: 0;" ng-show="$parent.currentCategory.InteropID === 'adt_top10'">
